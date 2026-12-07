@@ -47,7 +47,7 @@ const FIN = {
   caseback_brushed: { brush: C0 }, caseback_polished: {}, caseback_inner: { brush: C0 }, screw: {}, slot: {}, movement_ring: {},
   dial_sunburst: { brush: { t: 'rad', c: [0, 0] } }, dial_base: {}, ring_inner: {}, ring_outer: { brush: C0 },
   marker: {}, lume: {}, plaque_rim: {}, applique: {},
-  frame_brushed: { brush: { t: 'lin', d: [1, 0, 0] } }, frame_circular: { brush: { t: 'circ', c: SEC } }, frame_floor: {}, frame_polished: {},
+  frame_brushed: { brush: { t: 'lin', d: [1, 0, 0] } }, frame_circular: { brush: { t: 'circ', c: SEC } }, frame_floor: { brush: { t: 'lin', d: [1, 0, 0] } }, frame_polished: {},
   hand: {}, disc: {},
   link_brushed: { brush: Y }, link_polished: {}, link_satin: {}, endlink_brushed: { brush: Y }, pin: {}, springbar: {},
   cover_polished: {}, cover_brushed: { brush: Y }, cover_satin: {}, cover_logo: {}, clasp_satin: {},

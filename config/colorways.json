@@ -29,7 +29,7 @@
     "lume": { "c": "#efe2bc", "m": 0, "r": 0.65, "glow": "#7dffb0" },
     "frame_brushed": { "c": "#d8dadd", "m": 1, "r": 0.2, "an": 0.62, "tex": "lin", "tilt": 0.14 },
     "frame_circular": { "c": "#d8dadd", "m": 1, "r": 0.2, "an": 0.62, "tex": "circ", "tilt": 0.14 },
-    "frame_floor": { "c": "#cfd1d4", "m": 1, "r": 0.55 },
+    "frame_floor": { "c": "#d8dadd", "m": 1, "r": 0.2, "an": 0.62, "tex": "lin", "tilt": 0.14 },
     "frame_polished": { "c": "#e2e3e6", "m": 1, "r": 0.05 },
     "hand": { "c": "#e6e7ea", "m": 1, "r": 0.16 },
     "disc": { "c": "#e6e6e4", "m": 0, "r": 0.6 },
