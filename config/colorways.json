@@ -1,0 +1,88 @@
+{
+  "_help": "For brushed surfaces (those with tex), r is how smooth the scratches are along their length and an is how widely they spread the light, tilt is how strongly single scratches stand out. Every look in the viewer is set here. c = colour, m = metal (1) or paint/plastic (0), r = roughness (0 mirror, 1 matte), an = brushing strength, tex = brushing pattern (lin straight, circ circular, rad sunburst), cc = clear lacquer coat. 'base' is the Leadership watch; each colourway only lists what differs.",
+  "base": {
+    "case_polished": { "c": "#cfd1d5", "m": 1, "r": 0.07 },
+    "case_brushed": { "c": "#cfd1d5", "m": 1, "r": 0.2, "an": 0.62, "tex": "lin", "tilt": 0.14 },
+    "case_inner": { "c": "#c2c4c8", "m": 1, "r": 0.45 },
+    "bezel": { "c": "#d2d4d8", "m": 1, "r": 0.05 },
+    "crown": { "c": "#cfd1d5", "m": 1, "r": 0.1 },
+    "crown_recess": { "c": "#e6e6e4", "m": 0, "r": 0.5 },
+    "crown_monogram": { "c": "#dfe0e3", "m": 1, "r": 0.05 },
+    "tube": { "c": "#c2c4c8", "m": 1, "r": 0.3 },
+    "gasket": { "c": "#1c1c1e", "m": 0, "r": 0.6 },
+    "rubber": { "c": "#0e0e0f", "m": 0, "r": 0.8 },
+    "rehaut_brushed": { "c": "#cfd1d5", "m": 1, "r": 0.2, "an": 0.62, "tex": "circ", "tilt": 0.14 },
+    "rehaut_polished": { "c": "#d6d8dc", "m": 1, "r": 0.06 },
+    "caseback_brushed": { "c": "#cfd1d5", "m": 1, "r": 0.2, "an": 0.62, "tex": "circ", "tilt": 0.14 },
+    "caseback_polished": { "c": "#cfd1d5", "m": 1, "r": 0.07 },
+    "caseback_inner": { "c": "#c2c4c8", "m": 1, "r": 0.4, "an": 0.5, "tex": "circ" },
+    "screw": { "c": "#d2d4d8", "m": 1, "r": 0.12 },
+    "slot": { "c": "#0a0a0a", "m": 0, "r": 0.9 },
+    "movement_ring": { "c": "#9a9da2", "m": 1, "r": 0.5 },
+    "dial_sunburst": { "c": "#e9eaec", "m": 1, "r": 0.16, "an": 0.74, "tex": "rad", "cc": 1 },
+    "dial_base": { "c": "#bfc1c4", "m": 0.6, "r": 0.5 },
+    "ring_inner": { "c": "#e2e3e6", "m": 1, "r": 0.04 },
+    "ring_outer": { "c": "#8e9095", "m": 1, "r": 0.2, "an": 0.62, "tex": "circ", "tilt": 0.14 },
+    "marker": { "c": "#e8e9ec", "m": 1, "r": 0.04 },
+    "plaque_rim": { "c": "#e8e9ec", "m": 1, "r": 0.04 },
+    "applique": { "c": "#e8e9ec", "m": 1, "r": 0.04 },
+    "lume": { "c": "#efe2bc", "m": 0, "r": 0.65, "glow": "#7dffb0" },
+    "frame_brushed": { "c": "#d8dadd", "m": 1, "r": 0.2, "an": 0.62, "tex": "lin", "tilt": 0.14 },
+    "frame_circular": { "c": "#d8dadd", "m": 1, "r": 0.2, "an": 0.62, "tex": "circ", "tilt": 0.14 },
+    "frame_floor": { "c": "#cfd1d4", "m": 1, "r": 0.55 },
+    "frame_polished": { "c": "#e2e3e6", "m": 1, "r": 0.05 },
+    "hand": { "c": "#e6e7ea", "m": 1, "r": 0.16 },
+    "disc": { "c": "#e6e6e4", "m": 0, "r": 0.6 },
+    "link_brushed": { "c": "#cfd1d5", "m": 1, "r": 0.2, "an": 0.62, "tex": "lin", "tilt": 0.14 },
+    "link_polished": { "c": "#d2d4d8", "m": 1, "r": 0.06 },
+    "link_satin": { "c": "#c8cace", "m": 1, "r": 0.42 },
+    "endlink_brushed": { "c": "#cfd1d5", "m": 1, "r": 0.2, "an": 0.62, "tex": "lin", "tilt": 0.14 },
+    "pin": { "c": "#d2d4d8", "m": 1, "r": 0.15 },
+    "springbar": { "c": "#c2c4c8", "m": 1, "r": 0.3 },
+    "cover_polished": { "c": "#d2d4d8", "m": 1, "r": 0.06 },
+    "cover_brushed": { "c": "#cfd1d5", "m": 1, "r": 0.2, "an": 0.62, "tex": "lin", "tilt": 0.14 },
+    "cover_satin": { "c": "#c8cace", "m": 1, "r": 0.42 },
+    "cover_logo": { "c": "#dfe0e3", "m": 1, "r": 0.12 },
+    "clasp_satin": { "c": "#c8cace", "m": 1, "r": 0.4 },
+    "decal_ticks": { "c": "#ffffff", "m": 0, "r": 0.6 },
+    "decal_automatic": { "c": "#0c0c0d", "m": 0, "r": 0.6 },
+    "decal_seconds": { "c": "#0c0c0d", "m": 0, "r": 0.6 },
+    "decal_caseback": { "c": "#2e3035", "m": 0.3, "r": 0.6 },
+    "decal_inside": { "c": "#2e3035", "m": 0.3, "r": 0.6 },
+    "decal_blade": { "c": "#eceded", "m": 1, "r": 0.75 }
+  },
+  "colorways": {
+    "leadership": { "label": "Leadership", "sub": "Clean Silver", "swatch": "#dcdde0", "set": {} },
+    "courage": {
+      "label": "Courage", "sub": "Smoked Cherry", "swatch": "#5a1626",
+      "set": {
+        "case_polished": { "c": "#5b5d62" }, "case_brushed": { "c": "#5b5d62" }, "case_inner": { "c": "#55575c" },
+        "bezel": { "c": "#17181b", "r": 0.04 }, "crown": { "c": "#17181b", "r": 0.06 }, "crown_recess": { "c": "#4e1622" },
+        "caseback_brushed": { "c": "#5b5d62" }, "caseback_polished": { "c": "#5b5d62" }, "screw": { "c": "#5b5d62" },
+        "dial_sunburst": { "c": "#4e1622" }, "dial_base": { "c": "#3a0f18", "m": 0.2 }, "disc": { "c": "#4e1622", "m": 1, "r": 0.3, "cc": 1 },
+        "ring_inner": { "c": "#a9abb0" }, "ring_outer": { "c": "#5b5d62" },
+        "link_brushed": { "c": "#5b5d62" }, "link_polished": { "c": "#5b5d62" }, "link_satin": { "c": "#55575c" }, "endlink_brushed": { "c": "#5b5d62" }, "pin": { "c": "#5b5d62" },
+        "cover_polished": { "c": "#5b5d62" }, "cover_brushed": { "c": "#5b5d62" }, "cover_satin": { "c": "#55575c" },
+        "decal_seconds": { "c": "#ffffff" }, "decal_caseback": { "c": "#e6e7ea", "m": 1, "r": 0.25 }
+      }
+    },
+    "discipline": {
+      "label": "Discipline", "sub": "Black Steel", "swatch": "#17181b",
+      "set": {
+        "dial_sunburst": { "c": "#1a1b1f" }, "dial_base": { "c": "#0f1012", "m": 0.2 }, "disc": { "c": "#141518", "m": 1, "r": 0.3, "cc": 1 },
+        "crown_recess": { "c": "#101113" }, "decal_seconds": { "c": "#ffffff" }
+      }
+    }
+  },
+  "scenes": [
+    { "id": "studio", "label": "Studio", "file": "builtin:studio", "exposure": 1.25, "rot": 0 },
+    { "id": "softbox", "label": "Photo studio", "file": "env/studio_small_08.hdr", "exposure": 0.7, "rot": 180 },
+    { "id": "indoor", "label": "Indoors", "file": "env/lebombo.hdr", "exposure": 1.15, "rot": 0 },
+    { "id": "sunny", "label": "Sunny day", "file": "env/noon_grass.hdr", "exposure": 1.35, "rot": 0 },
+    { "id": "sky", "label": "Blue sky", "file": "env/kloofendal_48d_partly_cloudy_puresky.hdr", "exposure": 1.15, "rot": 0 },
+    { "id": "overcast", "label": "Overcast", "file": "env/kloofendal_overcast.hdr", "exposure": 0.95, "rot": 0 },
+    { "id": "sunset", "label": "Sunset", "file": "env/venice_sunset.hdr", "exposure": 1.0, "rot": 0 },
+    { "id": "night", "label": "Night street", "file": "env/cobblestone_street_night.hdr", "exposure": 1.6, "rot": 0 },
+    { "id": "city", "label": "City night", "file": "env/shanghai_bund.hdr", "bgGain": 0.5, "exposure": 1.3, "rot": 0 }
+  ]
+}
